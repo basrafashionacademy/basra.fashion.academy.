@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل كورس تصميم الأزياء</title>
+
+<style>
+body{
+  font-family:Tahoma,Arial;
+  background:#f7f4f2;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+}
+
+.box{
+  background:#fff;
+  padding:30px 40px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  width:400px;
+  text-align:center;
+}
+
+h2{
+  color:#5a3d3d;
+  margin-bottom:20px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:15px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+button{
+  padding:12px;
+  width:100%;
+  border:none;
+  border-radius:25px;
+  background:#5a3d3d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#7a5656;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>تسجيل الكورس</h2>
+
+  <!-- 🔴 بدّل الرابط هنا -->
+  <form action="https://formspree.io/f/mwvnkgdl" method="POST">
+
+    <!-- عنوان الإيميل -->
+    <input type="hidden" name="_subject" value="طالب جديد سجل في كورس اساسيات تصميم الأزياء">
+
+    <!-- صفحة الشكر -->
+    <input type="hidden" name="_next" value="successs.html">
+
+    <input type="text" name="الاسم الكامل" placeholder="الاسم الكامل" required>
+    <input type="email" name="البريد الإلكتروني" placeholder="البريد الإلكتروني" required>
+    <input type="tel" name="رقم الهاتف" placeholder="رقم الهاتف" required>
+    <input type="text" name="انستغرام" placeholder="انستغرام" required>
+    <input type="text" name="العنوان" placeholder="العنوان" required>
+
+    <select name="هل لديك ماكينة خياطة" required>
+      <option value="">هل لديك ماكينة خياطة؟</option>
+      <option>نعم</option>
+      <option>لا</option>
+    </select>
+
+    <input type="text" name="التحصيل الدراسي" placeholder="التحصيل الدراسي" required>
+
+    <textarea name="مدى المعرفة" placeholder="مدى معرفتك في تصميم الأزياء" rows="3" required></textarea>
+
+    <button type="submit">تسجيل الآن</button>
+
+  </form>
+</div>
+
+</body>
+</html>
